@@ -1,0 +1,8 @@
+﻿python	C:\ProgramData\anaconda3\python.exe
+py	C:\Windows\py.exe
+node	C:\Program Files\nodejs\node.exe
+pdftotext	NOT_FOUND
+mutool	NOT_FOUND
+magick	NOT_FOUND
+soffice	NOT_FOUND
+libreoffice	NOT_FOUND
